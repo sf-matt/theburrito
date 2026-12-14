@@ -12,6 +12,7 @@ The split is intentional:
 
 | Project | Purpose | Status | Risk |
 | --- | --- | --- | --- |
+| [`agentgateway-mcp-lab`](./agentgateway-mcp-lab/) | Compare MCP tool permissions with namespaced Kubernetes RBAC | Experimental lab backend | Isolated cluster only: unauthenticated internal MCP endpoint |
 | [`basic-flask-app`](./basic-flask-app/) | Reusable one-route Flask container for demos | Published to GHCR for AMD64 and ARM64 | Low |
 | [`image-signing-admission`](./image-signing-admission/) | Establish an unsigned control image for image-signing and admission experiments | Experimental unsigned baseline | Low: intentionally unsigned artifact |
 | [`kata-gcp-k8s-lab`](./kata-gcp-k8s-lab/) | Create a single-node Kubernetes and Kata Containers lab on GCP | Experimental lab | High: creates billable cloud resources and exposes intentionally unsafe workloads |
